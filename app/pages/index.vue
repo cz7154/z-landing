@@ -20,10 +20,10 @@ const features = [
 const plans = [
   {
     name: '小车共享',
-    subtitle: '适合小团队日常使用',
+    subtitle: '适合个人日常使用',
     description: '面向 5–10 人规模，在合理范围内共享线路资源。',
     features: [
-      '建议单节点 5–10 人使用',
+      '单节点 5–10 人使用',
       '控制共享规模',
       '支持多设备连接',
       '基础技术支持'
@@ -32,7 +32,7 @@ const plans = [
   },
   {
     name: '独享 IP',
-    subtitle: '适合重视出口隔离的业务',
+    subtitle: '适合个人或企业重视出口隔离的业务',
     description: '为你分配独立网络出口，不与其他客户共用该 IP。',
     features: [
       '出口 IP 由单一客户使用',
@@ -51,7 +51,7 @@ const faqItems = [
   },
   {
     label: '5–10 人小车是什么意思？',
-    content: '这是建议的单节点共享使用人数范围，适合人数精简的团队协作。具体可用人数和资源分配以实际套餐说明为准。'
+    content: '共享小车由你和其他用户(不超过9人)共用一个节点出口，价格更优惠，适合对 IP 独占要求不高的用户。具体可用人数和资源分配以实际套餐说明为准。'
   },
   {
     label: '独享 IP 是什么意思？',
@@ -96,7 +96,7 @@ const faqItems = [
           <div class="mt-12 flex flex-wrap gap-8 border-t border-default pt-8">
             <div>
               <div class="text-2xl font-bold">5–10 人</div>
-              <div class="mt-1 text-sm text-muted">建议单节点规模</div>
+              <div class="mt-1 text-sm text-muted">单节点规模</div>
             </div>
             <div>
               <div class="text-2xl font-bold">小规模共享</div>

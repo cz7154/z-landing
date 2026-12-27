@@ -90,11 +90,11 @@ function onSubmit() {
 
     <template #left>
       <p class="text-muted text-sm">
-        Built with Nuxt UI • © {{ new Date().getFullYear() }}
+        z-connect • © {{ new Date().getFullYear() }}
       </p>
     </template>
 
-    <template #right>
+    <!-- <template #right>
       <UButton
         to="https://go.nuxt.com/discord"
         target="_blank"
@@ -119,6 +119,6 @@ function onSubmit() {
         color="neutral"
         variant="ghost"
       />
-    </template>
+    </template> -->
   </UFooter>
 </template>
