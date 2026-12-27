@@ -204,7 +204,7 @@ const plans = [
                             </li>
                         </ul>
 
-                        <a href="/plans" class="mt-10 block rounded-xl px-6 py-4 text-center font-semibold" :class="plan.recommended
+                        <a href="/pricing" class="mt-10 block rounded-xl px-6 py-4 text-center font-semibold" :class="plan.recommended
                             ? 'bg-green-600 text-white hover:bg-green-700'
                             : 'border border-slate-200 hover:bg-slate-50'">
                             了解套餐详情
