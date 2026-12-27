@@ -1,82 +1,68 @@
-title: A plan for every need
-description: Our plans are designed to meet the requirements of both individuals and teams. Get the right plan that suits you.
+title: 为团队选择合适的连接方案
+description: 共享节点由你和他人(不超过9人)共用一个出口，价格更优惠；独享方案为每位用户提供一个专属 IP。选择月付、半年付或年付，按需安排。
 seo:
-  title: Pricing
-  description: Choose the plan that's right for you.
+  title: 共享与独享 IP 方案价格
+  description: 查看 9 人共享节点与独享 IP 方案，支持月付、半年付和年付。每档包含 1 个节点，并清楚列出对应周期的可用流量。
 navigation.icon: i-lucide-credit-card
 plans:
-  - title: Basic
-    description: A basic plan for individuals.
+  - id: shared
+    title: 共享小车
+    description: 购买后与你之外的其他用户（最多 10 人）共用一个节点出口使用。价格更优惠，适合对 IP 独占要求没有那么高的用户。
     price:
-      month: $9.9
-      year: $99.9
+      month: ¥39
+      halfYear: ¥199
+      year: ¥359
+    nodes:
+      month: 1
+      halfYear: 1
+      year: 1
+    traffic:
+      month: 100GB
+      halfYear: 100GB
+      year: 100GB
     button:
-      label: Get Started
+      label: 选择共享方案
       color: neutral
       variant: subtle
+      to: /signup
     features:
-      - 1 GB Storage
-      - 1 Email Account
-      - 1 Domain
-      - 1 Website
-      - 1 Database
-      - 1 SSL Certificate
-      - 1 Support Ticket
-  - title: Standard
-    description: A standard plan for small teams.
+      - 每档套餐包含 1 个节点
+      - 流量按所选付款周期提供
+      - 适合对 IP 独占要求不高的用户
+      - 基础技术支持
+  - id: dedicated
+    title: 独享 IP
+    description: 每位用户独享一个 IP，不与其他用户共用出口。适合对 IP 使用归属和隔离要求比较高的业务。
     price:
-      month: $19.9
-      year: $199.9
-    highlight: true
-    scale: true
+      month: ¥129
+      halfYear: ¥699
+      year: ¥1,299
+    nodes:
+      month: 1
+      halfYear: 1
+      year: 1
+    traffic:
+      month: 200GB
+      halfYear: 200GB
+      year: 200GB
     button:
-      label: Get Started
+      label: 选择独享方案
+      to: /signup
     features:
-      - 10 GB Storage
-      - 10 Email Accounts
-      - 10 Domains
-      - 10 Websites
-      - 10 Databases
-      - 10 SSL Certificates
-      - 10 Support Tickets
-  - title: Premium
-    description: A premium plan for large teams.
-    price:
-      month: $29.9
-      year: $299.9
-    button:
-      label: Get Started
-      color: neutral
-      variant: subtle
-    features:
-      - 100 GB Storage
-      - 100 Email Accounts
-      - 100 Domains
-      - 100 Websites
-      - 100 Databases
-      - 100 SSL Certificates
-      - 100 Support Tickets
-logos:
-  title: Trusted by the world's best
-  icons:
-    - i-simple-icons-amazonwebservices
-    - i-simple-icons-heroku
-    - i-simple-icons-netlify
-    - i-simple-icons-vercel
-    - i-simple-icons-cloudflare
+      - 每位用户独享 1 个 IP
+      - 不与其他用户共用出口
+      - 每档套餐包含 1 个节点
+      - 流量按所选付款周期提供
+      - 便于建立一致的连接习惯
+      - 优先技术支持
 faq:
-  title: Frequently asked questions
-  description: Everything you need to know about our plans and billing. Can't find the answer you're looking for? Reach out to our support team.
+  title: 套餐与付款常见问题
+  description: 了解共享和独享方案的区别，以及付款周期的计算方式。
   items:
-    - label: Is this a secure service?
-      content: Yes. All data is encrypted in transit and at rest, and every plan includes SSL certificates. We follow industry best practices to keep your data safe.
-    - label: How can I cancel my subscription?
-      content: You can cancel anytime from your account settings. Your plan stays active until the end of the current billing period and you won't be charged again.
-    - label: How does the free trial work?
-      content: Every plan comes with a 14-day free trial, no credit card required. Upgrade whenever you're ready and keep everything you've set up.
-    - label: Can I switch plans later?
-      content: Yes, you can upgrade or downgrade at any time. Changes take effect immediately and we prorate the difference on your next invoice.
-    - label: Do you offer refunds?
-      content: If you're not satisfied within the first 30 days, contact us and we'll issue a full refund, no questions asked.
-    - label: Do you offer support?
-      content: All plans include email support. The Standard and Premium plans also come with priority support and faster response times.
+    - label: 共享小车和独享 IP 有什么区别？
+      content: 共享小车由你和其他用户(不超过9人)共用一个节点出口，价格更优惠，适合对 IP 独占要求不高的用户；独享方案则是每位用户使用一个专属 IP，适合更重视 IP 使用归属和隔离的用户。
+    - label: 半年付和年付显示的是什么价格？
+      content: 页面显示的是对应周期的套餐总价。半年付覆盖 6 个月，年付覆盖 12 个月；下单前请核对付款页展示的周期、金额和服务内容。
+    - label: 选择独享 IP 能保证账号不受限制吗？
+      content: 不能。独享 IP 可以帮助明确网络出口的使用边界，但平台还会综合账号历史、设备、操作行为和政策合规等因素进行判断。
+

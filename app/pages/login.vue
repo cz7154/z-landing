@@ -57,10 +57,11 @@ function onSubmit(payload: FormSubmitEvent<Schema>) {
 </script>
 
 <template>
+    <!-- :providers="providers" -->
   <UAuthForm
     :fields="fields"
     :schema="schema"
-    :providers="providers"
+  
     title="Welcome back"
     icon="i-lucide-lock"
     @submit="onSubmit"

@@ -19,26 +19,32 @@ watch(searchOpen, (value) => {
   }
 })
 
-const items = computed(() => [{
-  label: 'Index',
+const items = computed(() => [
+//   {
+//   label: 'Index',
+//   to: '/'
+// },
+ {
+  label: '首页',
   to: '/'
-}, {
-  label: 'Home',
-  to: '/home'
-}, {
-  label: 'Docs',
-  to: '/docs',
-  active: isDocs.value
-}, {
-  label: 'Pricing',
+},
+//  {
+//   label: 'Docs',
+//   to: '/docs',
+//   active: isDocs.value
+// },
+ {
+  label: '价格',
   to: '/pricing'
-}, {
-  label: 'Blog',
-  to: '/blog'
-}, {
-  label: 'Changelog',
-  to: '/changelog'
-}])
+}
+// , {
+//   label: 'Blog',
+//   to: '/blog'
+// }, {
+//   label: 'Changelog',
+//   to: '/changelog'
+// }
+])
 </script>
 
 <template>
