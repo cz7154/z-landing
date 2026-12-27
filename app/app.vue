@@ -18,7 +18,7 @@ useHead({
 })
 
 useSeoMeta({
-  titleTemplate: '%s - Nuxt SaaS template',
+  titleTemplate: 'z-connect 官网',
   twitterCard: 'summary_large_image'
 })
 
