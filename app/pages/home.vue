@@ -11,7 +11,7 @@ const features = [
         description: '小规模用户共享，避免过度拥挤和资源争用。'
     },
     {
-        icon: '🚀',
+        icon: 'i-lucide-arrow-right',
         title: '独享节点方案',
         description: '需要更高隔离性的用户，可以选择独享节点。'
     }

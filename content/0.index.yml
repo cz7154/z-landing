@@ -1,151 +1,111 @@
-title: Ship Your SaaS at light speed
-description: Build production-ready SaaS applications with Nuxt UI's powerful components, authentication flows, and enterprise features. The same component library trusted by the entire Nuxt ecosystem.
+title: 为重要账号准备独享 IP
+description: 面向跨境电商与多账号团队，提供独享 IP 方案和 5–10 人小规模共享线路。让连接环境更清晰、团队协作更有序，日常运营少一些网络变量。
 seo:
-  title: Nuxt SaaS Template
-  description: Create stunning, fast and production-ready SaaS applications with Nuxt UI. 100+ Vue components, authentication, dark mode, and enterprise features built on Tailwind CSS.
+  title: 独享 IP 与 5–10 人小车｜跨境电商网络方案
+  description: 为跨境电商账号运营提供独享 IP 与 5–10 人小规模共享线路。了解固定网络出口、账号环境管理和团队用网的实用建议。
 navigation: false
 hero:
-  highlight: SaaS
+  highlight: 独享 IP
   links:
-    - label: Get started1
+    - label: 了解连接方案
       icon: i-lucide-arrow-right
       trailing: true
-      to: https://ui.nuxt.com/docs/getting-started/installation/nuxt
-      target: _blank
+      to: /pricing
       size: xl
-    - label: Use this template
-      icon: i-simple-icons-github
+    - label: 查看账号运营建议
+      icon: i-lucide-shield-check
       size: xl
       color: neutral
       variant: subtle
-      to: https://github.com/nuxt-ui-templates/saas
-      target: _blank
+      to: '#features'
 sections:
-  - title: Powered by Nuxt UI Components
-    description: Access the complete Nuxt UI component library with 100+ beautifully styled, accessible, and customizable Vue components. Everything you need to build professional SaaS applications.
+  - title: 一个出口，专注一组业务
+    description: 独享 IP 指网络出口由单一客户使用，不与其他客户共用同一个出口地址。对于需要长期维护店铺、广告或后台账号的团队，固定且专属的出口更便于建立一致的登录与协作习惯，减少共享出口带来的外部变量。
     id: features
     orientation: horizontal
     features:
-      - name: 100+ UI Components
-        description: From buttons to modals, data tables to forms - all styled with Tailwind CSS and accessible out of the box.
-        icon: i-lucide-package
-      - name: Authentication Ready
-        description: Pre-built login, signup, and password reset flows. Just connect your backend and start onboarding users.
-        icon: i-lucide-shield
-      - name: TypeScript First
-        description: Full TypeScript support with auto-completion, type safety, and IntelliSense for every component and composable.
-        icon: i-lucide-code-xml
-  - title: Built for Modern SaaS
-    description: Everything you need to launch and scale your SaaS. From beautiful marketing pages to complex dashboards, ship faster with production-ready patterns.
+      - name: 减少出口混用
+        description: 共享出口可能同时承载不同用户的访问行为。独享 IP 将出口使用范围收拢到你的业务团队，降低其他用户行为对网络声誉造成的牵连。
+        icon: i-lucide-shield-check
+      - name: 让环境更可管理
+        description: 账号由谁使用、从哪里登录、团队如何交接，都需要清晰的内部规范。专属出口便于团队统一网络入口，配合设备与权限管理保持操作有序。
+        icon: i-lucide-users-round
+      - name: 支持长期稳定运营
+        description: 为店铺、广告后台等日常工作减少频繁切换出口的情况，让团队更容易维持一致的连接习惯。平台审核与账号安全仍取决于多种因素，IP 不是单独的保证。
+        icon: i-lucide-workflow
+  - title: 5–10 人小车，团队共享更有边界
+    description: 小车面向 5–10 人规模的团队使用。相较人数更多的共享方式，较小的使用范围更方便沟通用量、安排成员和管理日常连接；如果业务需要更清晰的出口隔离，可选择独享 IP。
     orientation: horizontal
     reverse: true
     features:
-      - name: Edge Performance
-        description: Optimized for Core Web Vitals with automatic code splitting, lazy loading, and SSR/SSG support.
-        icon: i-lucide-zap
-      - name: Dark Mode Ready
-        description: Automatic theme switching with smooth transitions. Respects system preferences and remembers user choice.
-        icon: i-lucide-moon
-      - name: Global Ready
-        description: Built-in i18n support for 50+ languages with RTL/LTR layouts and @nuxt/fonts integration.
-        icon: i-lucide-globe
+      - name: 适合小团队协作
+        description: 适用于人数精简的运营团队、项目小组或共同工作的伙伴，连接资源由明确的团队成员使用。
+        icon: i-lucide-users
+      - name: 人数规模清楚
+        description: 建议按 5–10 人规划共享规模，避免成员范围不断扩张后难以管理。具体可用人数与资源安排请以套餐说明为准。
+        icon: i-lucide-list-checks
+      - name: 按业务需要升级
+        description: 日常协作可从小规模共享开始；对网络出口归属和使用隔离要求更高的业务，可评估独享方案。
+        icon: i-lucide-arrow-up-right
 features:
-  title: Everything You Need to Ship
-  description: Stop building from scratch. Focus on your unique features while Nuxt UI handles the foundations with battle-tested components and patterns.
+  title: 独享 IP，究竟解决什么问题？
+  description: 它主要帮助你管理网络出口和团队使用边界，不会替代账号合规、设备安全或平台规则。
   items:
-    - title: Beautiful Design System
-      description: Semantic color aliases, comprehensive design tokens, and Tailwind Variants for consistent, customizable styling.
-      icon: i-lucide-palette
-    - title: Accessible by Default
-      description: Built on Reka UI for robust accessibility. WCAG compliant components that work for everyone, everywhere.
-      icon: i-lucide-accessibility
-    - title: Developer Experience
-      description: Auto-imports, hot module replacement, and comprehensive documentation. Build faster with less friction.
-      icon: i-lucide-terminal
-    - title: SEO Optimized
-      description: Server-side rendering, automatic meta tags, sitemap generation, and Open Graph images out of the box.
-      icon: i-lucide-search
-    - title: Production Ready
-      description: Error handling, loading states, form validation, and security best practices built into every component.
-      icon: i-lucide-circle-check
-    - title: Infinitely Customizable
-      description: Override any style with the ui prop, customize globally with AppConfig, or use Tailwind classes directly.
-      icon: i-lucide-settings
+    - title: 出口由你使用
+      description: 独享的核心是出口地址不与其他客户共用，减少陌生用户的访问行为混在同一出口的情况。
+      icon: i-lucide-lock-keyhole
+    - title: 登录习惯更一致
+      description: 团队可以围绕相对固定的网络出口制定日常操作流程，减少无计划切换网络带来的管理复杂度。
+      icon: i-lucide-route
+    - title: 账号环境更易梳理
+      description: 将账号、成员、设备与网络出口对应记录，有助于排查异常登录提醒和内部交接问题。
+      icon: i-lucide-clipboard-check
+    - title: 降低共享出口的不确定性
+      description: 多人混用同一出口时，其他人的行为可能影响该出口的网络声誉。独享可减少这类外部关联。
+      icon: i-lucide-shield-alert
+    - title: 便于团队权限管理
+      description: 配合最小权限、独立账号和安全验证，让谁在什么设备上处理哪项业务更清楚。
+      icon: i-lucide-key-round
+    - title: 不等于平台“免风控”
+      description: 平台会综合账号历史、设备、操作行为与政策合规等因素判断风险。独享 IP 不能保证审核通过或账号不受限制。
+      icon: i-lucide-info
 testimonials:
-  headline: Trusted by Developers
-  title: Join Thousands Building with Nuxt UI
-  description: See why developers choose Nuxt UI to ship their SaaS applications faster and with more confidence.
+  headline: 选型与科普
+  title: 先理解网络出口，再规划账号环境
+  description: 以下是运营中常见的判断思路，实际效果还会受到账号状态、设备和操作规范等因素影响。
   items:
-    - quote: Nuxt UI transformed how we build. The component quality is exceptional - everything just works with perfect TypeScript support, accessibility, and dark mode built in.
+    - quote: 多店铺日常运营时，先明确每个账号由谁负责、使用哪些设备，再规划团队网络出口，通常比临时切换线路更容易管理。
       user:
-        name: Sarah Chen
-        description: CTO at TechScale Solutions
+        name: 账号与成员对应
+        description: 运营管理建议
         avatar:
           src: https://i.pravatar.cc/120?img=1
-    - quote: We shipped our MVP in 2 weeks instead of 2 months. The authentication flows and form components saved us countless hours of development time.
+    - quote: 多人共用一个出口，意味着出口层面会汇集多人的网络活动。小规模共享可以减少成员过多带来的管理复杂度，但仍需团队约定使用范围。
       user:
-        name: Marcus Rodriguez
-        description: VP of Engineering at DataFlow
+        name: 了解共享出口
+        description: 网络基础知识
         avatar:
           src: https://i.pravatar.cc/120?img=7
-    - quote: The design system with AppConfig is brilliant. We maintain brand consistency across all our products while leveraging the full component library.
+    - quote: 独享 IP 关注的是出口地址由谁使用；它不自动等于独立设备、独立浏览器环境，也不能替代账号权限和安全管理。
       user:
-        name: David Kumar
-        description: Security Director at SecureStack
+        name: 区分 IP 与设备
+        description: 账号环境科普
         avatar:
           src: https://i.pravatar.cc/120?img=3
-    - quote: Perfect Lighthouse scores out of the box. Our Core Web Vitals improved dramatically just by switching to Nuxt UI components.
+    - quote: 收到平台安全提示时，应先核实账号登录记录、成员操作和平台要求，再按官方流程处理，不要把更换 IP 当成唯一解决办法。
       user:
-        name: Emily Zhang
-        description: Lead Architect at ScaleForce
+        name: 规范处理提醒
+        description: 账号安全建议
         avatar:
           src: https://i.pravatar.cc/120?img=5
-    - quote: The Tailwind Variants system makes customization so intuitive. We can override any component style while keeping the functionality intact.
-      user:
-        name: James Wilson
-        description: DevOps Lead at CloudPro
-        avatar:
-          src: https://i.pravatar.cc/120?img=8
-    - quote: From the SaaS template to production in days. The pre-built layouts, navigation, and content structure accelerated our launch.
-      user:
-        name: Lisa Patel
-        description: CEO at AutoScale
-        avatar:
-          src: https://i.pravatar.cc/120?img=9
-    - quote: Reka UI foundation means accessibility is never an afterthought. We achieved WCAG compliance without any custom work.
-      user:
-        name: Michael Torres
-        description: Frontend Lead at AccessFirst
-        avatar:
-          src: https://i.pravatar.cc/120?img=11
-    - quote: The documentation is outstanding. Every component has clear examples, and the community on Discord is incredibly helpful.
-      user:
-        name: Rachel Kim
-        description: Performance Engineer at APIHub
-        avatar:
-          src: https://i.pravatar.cc/120?img=10
-    - quote: We replaced three different UI libraries with Nuxt UI. The consistency and quality across all components is unmatched.
-      user:
-        name: Thomas Weber
-        description: UI Architecture Lead at DesignScale
-        avatar:
-          src: https://i.pravatar.cc/120?img=12
-    - quote: The integration with Nuxt modules is seamless. Color mode, fonts, icons - everything works together perfectly.
-      user:
-        name: Sophia Martinez
-        description: Integration Specialist at TechFlow
-        avatar:
-          src: https://i.pravatar.cc/120?img=14
 cta:
-  title: Ready to build an amazing SaaS?
-  description: Join thousands of developers building with Nuxt and Nuxt UI. Get this template and start shipping today.
+  title: 为你的团队选一条合适的连接方案
+  description: 5–10 人小规模共享，或为业务配置独享 IP。先按团队人数、账号管理方式和使用需求选择，再查看具体套餐说明。
   links:
-    - label: Start building
-      to: 'https://ui.nuxt.com/docs/getting-started/installation/nuxt'
-      target: _blank
+    - label: 查看连接方案
+      to: /pricing
       trailingIcon: i-lucide-arrow-right
-    - label: View on GitHub
-      to: 'https://github.com/nuxt-ui-templates/saas'
-      target: _blank
-      variant: subtle
-      icon: i-simple-icons-github
+    # - label: 立即注册
+    #   to: /signup
+    #   variant: subtle
+    #   icon: i-lucide-user-plus
