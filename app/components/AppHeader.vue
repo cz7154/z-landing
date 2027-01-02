@@ -47,6 +47,10 @@ const items = computed(() => [
   label: 'Changelog',
   to: '/changelog'
 }
+// , {
+//   label: 'api-demo',
+//   to: '/api-demo'
+// }
 ])
 </script>
 

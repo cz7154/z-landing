@@ -22,6 +22,19 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  vite: {
+    server: {
+      // Local development only. Production uses the site's Nginx reverse proxy.
+      proxy: {
+        '/api/backend': {
+          target: process.env.NUXT_API_BASE_URL || process.env.API_BASE_URL || process.env.NUXT_PUBLIC_API_BASE_URL || 'https://admin.czvps.top',
+          changeOrigin: true,
+          rewrite: path => path.replace(/^\/api\/backend/, '')
+        }
+      }
+    }
+  },
+
   content: {
     experimental: {
       sqliteConnector: 'native'
