@@ -56,7 +56,7 @@ function onSubmit() {
   />
 
   <UFooter :ui="{ top: 'border-b border-default' }">
-    <template #top>
+    <!-- <template #top>
       <UContainer>
         <UFooterColumns :columns="columns">
           <template #right>
@@ -86,7 +86,7 @@ function onSubmit() {
           </template>
         </UFooterColumns>
       </UContainer>
-    </template>
+    </template> -->
 
     <template #left>
       <p class="text-muted text-sm">

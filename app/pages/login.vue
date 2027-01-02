@@ -24,6 +24,18 @@ const fields = [{
   label: 'Password',
   type: 'password' as const,
   placeholder: 'Enter your password'
+},
+  {
+    name: 'otp',
+    type: 'otp',
+    label: '验证码',
+    length: 6,
+    placeholder: '○'
+  },{
+  name: 'captcha',
+  label: '验证码',
+  type: 'captcha' as const,
+  placeholder: 'Enter your verification code'
 }, {
   name: 'remember',
   label: 'Remember me',
@@ -80,6 +92,22 @@ function onSubmit(payload: FormSubmitEvent<Schema>) {
         tabindex="-1"
       >Forgot password?</ULink>
     </template>
+        <!-- <template #captcha-field="{ state, field }">
+      <div class="flex items-center gap-3">
+        <UInput
+          v-model="state[field.name]"
+          :placeholder="field.placeholder"
+          class="flex-1"
+        />
+
+        <img
+          :src="captchaUrl"
+          class="w-[120px] h-10 rounded-md cursor-pointer object-cover"
+          alt="验证码"
+          @click="refreshCaptcha"
+        />
+      </div>
+    </template> -->
 
     <template #footer>
       By signing in, you agree to our <ULink

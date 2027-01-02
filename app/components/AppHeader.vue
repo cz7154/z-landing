@@ -28,22 +28,25 @@ const items = computed(() => [
   label: '首页',
   to: '/'
 },
-//  {
-//   label: 'Docs',
-//   to: '/docs',
-//   active: isDocs.value
-// },
+ {
+  label: 'Docs',
+  to: '/docs',
+  active: isDocs.value
+},
  {
   label: '价格',
   to: '/pricing'
+}, {
+  label: '防诈骗',
+  to: '/anti-fraud'
 }
-// , {
-//   label: 'Blog',
-//   to: '/blog'
-// }, {
-//   label: 'Changelog',
-//   to: '/changelog'
-// }
+, {
+  label: 'Blog',
+  to: '/blog'
+}, {
+  label: 'Changelog',
+  to: '/changelog'
+}
 ])
 </script>
 
